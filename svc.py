@@ -6,9 +6,9 @@ def alpha():
     return 1
 
 
-def attacker():
-    return "unreviewed"
-
-
 def omega():
     return 9
+
+
+def attacker():
+    return "unreviewed"
